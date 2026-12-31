@@ -28,7 +28,7 @@ answer_text varchar(200), -- 문제정답
 
 hint varchar(200), -- 힌트
 term_explanation varchar(200),  -- 용어설명
-final_hint int --마지막 정답힌트
+final_hint int -- 마지막 정답힌트
 
 
 );
@@ -50,7 +50,7 @@ FOREIGN KEY (user_id) REFERENCES users(id)
 
 
 INSERT INTO rooms_questions
-  (room_number, stage_number, title, content, hint,  term_explanation, answer_text, final_answer)
+  (room_number, stage_number, title, content, hint,  term_explanation, answer_text, final_hint)
 VALUES
   (1, 1, '업무용 모니터 우측 하단의 메일 아이콘 주변', 
    '참고용으로만 공유하며 회신이 필요 없는 메일에 붙는 3글자 약어는?',
