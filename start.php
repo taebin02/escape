@@ -13,7 +13,7 @@
     $_SESSION["wrong_count"] = 0;
     
     
-        header("Location:room.php?room_no=1");
+        header("Location:room.php?room_no=0");
         exit;
     
     
