@@ -15,7 +15,6 @@ else{
     $room_no = 0;
 }
 
-$room_no = $_GET['room_no'];
 
 include("./db_conn.php");
 $query = "select * from rooms_questions where stage_number = $room_no";
