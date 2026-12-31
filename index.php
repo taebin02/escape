@@ -15,7 +15,7 @@
             <h1>사회초년생 탈출</h1>
             <p class="story">첫 출근 날, 아무 말도 못 알아듣겠다.</p>
                <p class="story"> "기안 올리고 전결 받아 오세요." …네?</p>            
-            <a href = "login.php" class = "btn">게임시작</a>
+            <a href = "start.php" class = "btn">게임시작</a>
         </div>
 
     </body>
