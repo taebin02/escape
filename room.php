@@ -15,7 +15,7 @@ else{
     $room_no = 0;
 }
 
-$romm_no = $_GET["romm_no"];
+$room_no = $_GET['room_no'];
 
 include("./db_conn.php");
 $query = "select * from rooms_questions where stage_number = $room_no";
@@ -56,7 +56,7 @@ $row = mysqli_fetch_array($result);
     }
     ?>
     <div class="question-card">
-        <p class="question">echo $row["cotent"]</p>
+        <p class="question"><?= $row["content"]?></p>
 
         <form action="check_answer.php" method="post">
             <?php echo "<input type='hidden' name='room_no' value='$room_no'>"; ?>
@@ -65,7 +65,8 @@ $row = mysqli_fetch_array($result);
         </form>
 
         <button type="button" class="hint-btn" onClick="toggleHint()">힌트 보기</button>
-        <div class="hint-box" id="hint-box">힌트가 들어갈 자리</div>
+        <div class="hint-box" id="hint-box"><?= $row["hint"]?></div>
+        
 
         <p><a href="room.php">사무실로 돌아가기</a></p>
     </div>
