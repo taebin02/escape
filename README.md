@@ -32,7 +32,7 @@ PHP 변수 이름
 
 DB 이름·표·칸
 
-- DB 이름: escape_db (팀 확정 필요)
+- DB 이름: temp_db (팀 확정 필요)
 - 표: users, rooms_questions, game_records
 - 칸 이름은 기획서 표 그대로 사용하고 임의로 바꾸지 않기
 
