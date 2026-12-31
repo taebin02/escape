@@ -1,0 +1,77 @@
+
+@font-face {
+    font-family: 'PyeongchangPeace';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2206-02@1.0/PyeongChangPeace-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
+}
+
+.container{
+    text-align: center;
+    padding-top: 25vh;
+    
+
+
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #ffd15c;
+    color: black;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+body {
+   background:
+    radial-gradient(circle at 8% 12%, white 2px, transparent 3px),
+    radial-gradient(circle at 18% 35%, #ffd15c 1px, transparent 2px),
+    radial-gradient(circle at 12% 62%, white 2px, transparent 3px),
+    radial-gradient(circle at 28% 8%, white 1px, transparent 2px),
+    radial-gradient(circle at 30% 75%, white 2px, transparent 3px),
+    radial-gradient(circle at 45% 6%, #ffd15c 2px, transparent 3px),
+    radial-gradient(circle at 55% 68%, white 2px, transparent 3px),
+    radial-gradient(circle at 65% 10%, white 1px, transparent 2px),
+    radial-gradient(circle at 75% 58%, white 2px, transparent 3px),
+    radial-gradient(circle at 82% 18%, #ffd15c 3px, transparent 4px),
+    radial-gradient(circle at 88% 42%, white 1px, transparent 2px),
+    radial-gradient(circle at 94% 8%, white 2px, transparent 3px),
+    radial-gradient(circle at 92% 72%, white 2px, transparent 3px),
+     linear-gradient(#0b0c1e, #3b2f63);
+    color: white;
+    min-height: 100vh;
+    margin: 0;
+
+}
+h1 {
+    font-family: 'PyeongchangPeace', sans-serif;
+    font-weight: 700;
+    font-size: 100px;
+    margin: 0;
+    color: #ffd15c;
+    text-shadow: 0 0 30px #ff9d2e;
+}
+
+.story {
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: 30px;
+    letter-spacing: 1px;       
+}
+
+input {
+    width: 320px;          
+    padding: 10px;        
+    margin: 8px;
+    font-size: 22px;      
+    box-sizing: border-box;
+    border: 0;
+    border-radius: 5px;
+    text-align: center;
+   
+   
+}
