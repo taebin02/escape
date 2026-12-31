@@ -49,6 +49,28 @@ DB 이름·표·칸
 - 버튼: btn
 - 힌트 영역: hint-box, 힌트 버튼: hint-btn
 - 타이머 표시: timer
+폼에서 보내는 이름 추가
+
+- 아이디: uid
+- 비밀번호: pw
+- 최종 비밀번호 입력: final_password
+
+PHP 변수 이름 추가
+
+- 아이디: $uid
+- 비밀번호: $pw
+- 최종 비밀번호 입력값: $final_password
+- 걸린 시간: $clear_time_sec
+
+DB 칸 이름 확정
+
+- users: id, uid, pw, nickname, created_at
+- rooms_questions: id, room_number, title, content, answer_text, digit, hint, term_explanation
+- game_records: id, user_id, clear_time_sec, hint_used_count, wrong_count, is_cleared, current_room, started_at, finished_at
+
+파일 이름 추가
+
+- join.php, join_process.php, login.php, login_process.php, logout.php
 
 브랜치 이름
 
