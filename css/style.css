@@ -128,7 +128,7 @@ input {
 .room5 { background-image: url("../images/room5.jpg"); }
 
 .room1, .room2, .room3, .room4, .room5 {
-    background-size: cover;
+    background-size: 100% 100%;
     background-position: left center;
     background-attachment: fixed;
 }
