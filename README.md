@@ -72,6 +72,41 @@ DB 칸 이름 확정
 
 - join.php, join_process.php, login.php, login_process.php, logout.php
 
+## 역할별 담당 파일
+
+### 조장
+- `join_process.php`
+- `login_process.php`
+- `start.php`
+- `ending.php`
+- `ranking.php`
+- `logout.php`
+- Git 관리, 통합
+
+### 화면 담당
+- `index.php`
+- `join.php`
+- `login.php`
+- `css/style.css`
+- `js/game.js`
+- 화면, 디자인, 타이머
+
+### DB 담당
+- `schema.sql`
+- `db_conn.example.php`
+- `users`, `rooms_questions`, `game_records` 테이블
+- 문제 데이터
+
+### 로직 담당
+- `room.php`
+- `check_answer.php`
+- 문제 표시, 정답 검증, 로그인 검사
+
+### 게임 흐름
+회원가입 → 로그인 → 게임 시작 → 방 1~4 → 엔딩 → 랭킹
+
+> `db_conn.php`는 각자 만들고 push하지 않기
+
 브랜치 이름
 
 - 화면: feature/frontend
