@@ -15,7 +15,12 @@ else{
     $room_no = 0;
 }
 
-
+if(isset($_SESSION['start_time'])){
+    $sec = time() - $_SESSION['start_time'];
+}
+else{
+    $sec = 0;
+}
 include("./db_conn.php");
 $query = "select * from rooms_questions where stage_number = $room_no";
 $result = mysqli_query($conn, $query);
@@ -34,12 +39,35 @@ $row = mysqli_fetch_array($result);
 </head>
 
 <?php echo "<body class='room$room_no'>"; ?>
+<div class="timer" id="timer"></div>
+<script>
+    let sec = <?php echo $sec; ?>;
+
+    function showTime(){
+        let m = parseInt(sec / 60);
+        let s = sec % 60;
+
+        if(m < 10){
+            m = "0" + m;
+        }
+        if(s < 10){
+            s = "0" + s;
+        }
+
+        document.getElementById("timer").innerHTML = m + " : " + s;
+
+        sec = sec + 1;
+    }
+
+    showTime();
+    setInterval(showTime, 1000);
+</script>
 
 <?php if($room_no == 0){ ?>
 
     
     <div class="office">
-        <img src="images/office.jpg" alt="밤의 사무실">
+        <img src="images/office.jpg?v=11" alt="밤의 사무실">
         <?php echo "<div class='noffice'>$nickname</div>"; ?>
         <a class="item" href="room.php?room_no=1" title="모니터"   style="left:31%; top:37%; width:18%; height:27%"></a>
         <a class="item" href="room.php?room_no=2" title="서류함"   style="left:53%; top:47%; width:17%; height:19%"></a>

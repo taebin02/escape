@@ -115,11 +115,11 @@ input {
     
 }
 
-.room1 { background-image: url("../images/room1.jpg"); }
-.room2 { background-image: url("../images/room2.jpg"); }
-.room3 { background-image: url("../images/room3.jpg"); }
-.room4 { background-image: url("../images/room4.jpg"); }
-.room5 { background-image: url("../images/room5.jpg"); }
+.room1 { background-image: url("../images/room1.jpg?v=5"); }
+.room2 { background-image: url("../images/room2.jpg?v=6"); }
+.room3 { background-image: url("../images/room3.jpg?v=11"); }
+.room4 { background-image: url("../images/room4.jpg?v=10"); }
+.room5 { background-image: url("../images/room5.jpg?v=3"); }
 
 .room1, .room2, .room3, .room4, .room5 {
     background-size: 100% 100%;
@@ -179,4 +179,14 @@ input {
 
 p a{
     color: #ffd15c;
+}
+
+.timer{
+    position: fixed;
+    top: 20px;
+    right: 30px;
+    z-index: 10;
+    font-size: 36px;
+    font-weight: bold;
+    color: #ff6b6b;
 }
