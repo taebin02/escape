@@ -11,6 +11,7 @@
     $_SESSION["current_room"] = 1;
     $_SESSION["hint_used_count"] = 0;
     $_SESSION["wrong_count"] = 0;
+    unset($_SESSION["record_saved"]); // 새 게임이므로 이전 저장 표시 지우기
     
     
         header("Location:room.php?room_no=0");
